@@ -1,0 +1,13 @@
+order_id,customer_id,customer_name,city,order_date,product,category,Amount,discount,final_amount
+1001,C001,Ayan Das,Kolkata,2024-01-05,Laptop,Electronics,55000,5000,50000
+1002,C002,Rahul Sharma,Delhi,2024-01-07,Phone,Electronics,20000,,20000
+1003,C003,Neha Singh,Mumbai,2024-01-10,Headphones,Accessories,3000,300,2700
+1004,C001,Ayan Das,Kolkata,2024-01-12,Laptop,Electronics,55000,5000,50000
+1005,C004,Ankit Verma,Bangalore,2024-01-15,Tablet,Electronics,15000,1500,13500
+1006,C005,Priya Mehta,Pune,2024-01-18,,Accessories,2000,200,1800
+1007,C006,Simran Kaur,Chandigarh,2024-01-20,Smartwatch,Electronics,8000,,8000
+1008,C007,Arjun Reddy,Hyderabad,2024-01-22,Camera,Electronics,30000,3000,27000
+1009,C002,Rahul Sharma,Delhi,2024-01-25,Phone,Electronics,20000,1000,19000
+1010,C008,Karan Patel,Ahmedabad,2024-01-28,Laptop,Electronics,55000,,55000
+1011,C009,Meera Iyer,Chennai,2024-02-01,Headphones,Accessories,3000,300,2700
+1012,C010,Vikram Joshi,Jaipur,2024-02-03,Tablet,Electronics,15000,,15000
